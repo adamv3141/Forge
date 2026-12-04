@@ -14,8 +14,6 @@ Command line (no CMake tools needed): open "x64 Native Tools Command Prompt for 
 
 cl /std:c++17 /O2 /EHsc main.cpp /Fe:forge.exe
 
-(Libraries link automatically.) Check that the new build is running: the window title must start with "Forge" and show "particles". If it says "Forge Lite" you are still running an old forge.exe and the build failed. Scroll up in the command prompt to see the error.
-
 Visual Studio CMake: File > Open > Folder, set x64-Release, Build All.
 
 What is in the scene
@@ -54,4 +52,5 @@ forge.exe S K width height adapterIndex [model] (all optional). Knot triangles =
 
 If something fails
 
-The console window prints the failing line or shader error. Send it to Claude along with the title-bar text.
+The console window prints the failing line or shader error.
+please report it to me immediately through feedback or throughy my DC server.
