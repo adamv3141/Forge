@@ -66,5 +66,5 @@ join our Patreon for latest demo build release and much more details announcemen
 # Links
 
 - Discord : https://discord.gg/n5VtdjQBH2
-- Patreon :
+- Patreon : https://www.patreon.com/c/Mr_Adam_dev_v3141
 - Donation :
