@@ -1,0 +1,33 @@
+name: build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    name: Geometry, math and importer tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and run the tests
+        run: |
+          g++ -std=c++17 -O1 -Wall -Wextra scene_tests.cpp -o scene_tests
+          ./scene_tests
+
+  windows:
+    name: Compile Forge and its shaders on Windows
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ilammy/msvc-dev-cmd@v1
+      - name: Compile with MSVC
+        shell: cmd
+        run: cl /nologo /std:c++17 /O2 /EHsc main.cpp /Fe:forge.exe
+      - name: Compile every shader with fxc
+        run: python check_shaders.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: forge-windows-x64
+          path: forge.exe
+          
