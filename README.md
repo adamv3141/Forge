@@ -65,6 +65,6 @@ join our Patreon for latest demo build release and much more details announcemen
 
 # Links
 
-- Discord :
+- Discord : https://discord.gg/n5VtdjQBH2
 - Patreon :
 - Donation :
