@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.20)
+project(Forge CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+add_executable(forge main.cpp loaders.h scene.h gmath.h)
+target_link_libraries(forge PRIVATE d3d11 dxgi d3dcompiler user32 shell32)
